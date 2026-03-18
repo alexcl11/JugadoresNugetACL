@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="JugadoresNugetACL/JugadoresNugetACL.csproj" />
+  <Project Path="MvcJugadoresTest/MvcJugadoresTest.csproj" />
+</Solution>

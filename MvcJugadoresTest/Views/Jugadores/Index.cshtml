@@ -1,0 +1,31 @@
+﻿@model List<Jugador>
+<h1>Nuget Jugadores</h1>
+
+<hr />
+
+@if (Model != null)
+{
+    <table class="table table-bordered">
+        <thead>
+            <th>Numero</th>
+            <th>Nombre</th>
+            <th>Posicion</th>
+            <th>Edad</th>
+            <th>Imagen</th>
+        </thead>
+        <tbody>
+            @foreach (Jugador jugador in Model)
+            {
+                <tr>
+                    <td>@jugador.Numero</td>
+                    <td>@jugador.Nombre</td>
+                    <td>@jugador.Posicion</td>
+                    <td>@jugador.Edad</td>
+                    <td>
+                        <img src="@jugador.Imagen" style="width: 100px; height:auto"/>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
